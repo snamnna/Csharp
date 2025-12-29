@@ -11,8 +11,14 @@ namespace FirstProject
     {
         static void Main(string[] args)
         {
-            
+            SayHi("Sanna");
 
         }
+
+        static void SayHi(string name)
+        {
+            Console.WriteLine($"Hello {name}");
+        }
+
     }
 }
