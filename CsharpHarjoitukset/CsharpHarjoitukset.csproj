@@ -1,0 +1,116 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Lists\.vs\FirstProject.slnx\v18\DocumentLayout.backup.json" />
+    <Content Include="Lists\.vs\FirstProject.slnx\v18\DocumentLayout.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="2DArray\2DArray.csproj" />
+    <None Include="Calculator\Calculator.csproj" />
+    <None Include="Classes\Classes.csproj" />
+    <None Include="Exception\Exception.csproj" />
+    <None Include="For\For.csproj" />
+    <None Include="GuessingGame\Guessing game.csproj" />
+    <None Include="If\If.csproj" />
+    <None Include="Lists\.vs\FirstProject\CopilotIndices\18.0.981.45449\CodeChunks.db" />
+    <None Include="Lists\.vs\FirstProject\CopilotIndices\18.0.981.45449\SemanticSymbols.db" />
+    <None Include="Lists\FirstProject.csproj" />
+    <None Include="Lists\FirstProject.slnx" />
+    <None Include="MethodReturn\MethodReturn.csproj" />
+    <None Include="Methods\Methods.csproj" />
+    <None Include="Power\Power.csproj" />
+    <None Include="Switch\Switch.csproj" />
+    <None Include="While\While.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="2DArray\bin\Debug\net10.0\" />
+    <Folder Include="2DArray\bin\Release\net10.0\" />
+    <Folder Include="2DArray\obj\Debug\net10.0\refint\" />
+    <Folder Include="2DArray\obj\Debug\net10.0\ref\" />
+    <Folder Include="2DArray\obj\Release\net10.0\refint\" />
+    <Folder Include="2DArray\obj\Release\net10.0\ref\" />
+    <Folder Include="Calculator\bin\Debug\net10.0\" />
+    <Folder Include="Calculator\bin\Release\net10.0\" />
+    <Folder Include="Calculator\obj\Debug\net10.0\refint\" />
+    <Folder Include="Calculator\obj\Debug\net10.0\ref\" />
+    <Folder Include="Calculator\obj\Release\net10.0\refint\" />
+    <Folder Include="Calculator\obj\Release\net10.0\ref\" />
+    <Folder Include="Classes\bin\Debug\net10.0\" />
+    <Folder Include="Classes\bin\Release\net10.0\" />
+    <Folder Include="Classes\obj\Debug\net10.0\refint\" />
+    <Folder Include="Classes\obj\Debug\net10.0\ref\" />
+    <Folder Include="Classes\obj\Release\net10.0\refint\" />
+    <Folder Include="Classes\obj\Release\net10.0\ref\" />
+    <Folder Include="Exception\bin\Debug\net10.0\" />
+    <Folder Include="Exception\bin\Release\net10.0\" />
+    <Folder Include="Exception\obj\Debug\net10.0\refint\" />
+    <Folder Include="Exception\obj\Debug\net10.0\ref\" />
+    <Folder Include="Exception\obj\Release\net10.0\refint\" />
+    <Folder Include="Exception\obj\Release\net10.0\ref\" />
+    <Folder Include="For\bin\Debug\net10.0\" />
+    <Folder Include="For\bin\Release\net10.0\" />
+    <Folder Include="For\obj\Debug\net10.0\refint\" />
+    <Folder Include="For\obj\Debug\net10.0\ref\" />
+    <Folder Include="For\obj\Release\net10.0\refint\" />
+    <Folder Include="For\obj\Release\net10.0\ref\" />
+    <Folder Include="GuessingGame\bin\Debug\net10.0\" />
+    <Folder Include="GuessingGame\bin\Release\net10.0\" />
+    <Folder Include="GuessingGame\obj\Debug\net10.0\refint\" />
+    <Folder Include="GuessingGame\obj\Debug\net10.0\ref\" />
+    <Folder Include="GuessingGame\obj\Release\net10.0\refint\" />
+    <Folder Include="GuessingGame\obj\Release\net10.0\ref\" />
+    <Folder Include="If\bin\Debug\net10.0\" />
+    <Folder Include="If\bin\Release\net10.0\" />
+    <Folder Include="If\obj\Debug\net10.0\refint\" />
+    <Folder Include="If\obj\Debug\net10.0\ref\" />
+    <Folder Include="If\obj\Release\net10.0\refint\" />
+    <Folder Include="If\obj\Release\net10.0\ref\" />
+    <Folder Include="Lists\.vs\FirstProject.slnx\copilot-chat\06567bac\sessions\" />
+    <Folder Include="Lists\bin\Debug\net10.0\" />
+    <Folder Include="Lists\bin\Release\net10.0\" />
+    <Folder Include="Lists\obj\Debug\net10.0\refint\" />
+    <Folder Include="Lists\obj\Debug\net10.0\ref\" />
+    <Folder Include="Lists\obj\Release\net10.0\refint\" />
+    <Folder Include="Lists\obj\Release\net10.0\ref\" />
+    <Folder Include="MethodReturn\bin\Debug\net10.0\" />
+    <Folder Include="MethodReturn\bin\Release\net10.0\" />
+    <Folder Include="MethodReturn\obj\Debug\net10.0\refint\" />
+    <Folder Include="MethodReturn\obj\Debug\net10.0\ref\" />
+    <Folder Include="MethodReturn\obj\Release\net10.0\refint\" />
+    <Folder Include="MethodReturn\obj\Release\net10.0\ref\" />
+    <Folder Include="Methods\bin\Debug\net10.0\" />
+    <Folder Include="Methods\bin\Release\net10.0\" />
+    <Folder Include="Methods\obj\Debug\net10.0\refint\" />
+    <Folder Include="Methods\obj\Debug\net10.0\ref\" />
+    <Folder Include="Methods\obj\Release\net10.0\refint\" />
+    <Folder Include="Methods\obj\Release\net10.0\ref\" />
+    <Folder Include="Power\bin\Debug\net10.0\" />
+    <Folder Include="Power\bin\Release\net10.0\" />
+    <Folder Include="Power\obj\Debug\net10.0\refint\" />
+    <Folder Include="Power\obj\Debug\net10.0\ref\" />
+    <Folder Include="Power\obj\Release\net10.0\refint\" />
+    <Folder Include="Power\obj\Release\net10.0\ref\" />
+    <Folder Include="Switch\bin\Debug\net10.0\" />
+    <Folder Include="Switch\bin\Release\net10.0\" />
+    <Folder Include="Switch\obj\Debug\net10.0\refint\" />
+    <Folder Include="Switch\obj\Debug\net10.0\ref\" />
+    <Folder Include="Switch\obj\Release\net10.0\refint\" />
+    <Folder Include="Switch\obj\Release\net10.0\ref\" />
+    <Folder Include="While\bin\Debug\net10.0\" />
+    <Folder Include="While\bin\Release\net10.0\" />
+    <Folder Include="While\obj\Debug\net10.0\refint\" />
+    <Folder Include="While\obj\Debug\net10.0\ref\" />
+    <Folder Include="While\obj\Release\net10.0\refint\" />
+    <Folder Include="While\obj\Release\net10.0\ref\" />
+  </ItemGroup>
+
+</Project>
